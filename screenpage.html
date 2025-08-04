@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BrainQuest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated moving elements background -->
+    <div id="movingElementsContainer"></div>
+
+    <h1>BrainQuest</h1>
+    <p class="tagline">Unlock Fun, Learn Smart!</p>
+    <p>Pick a Subject:</p>
+    <button class="button" onclick="startGame('English')">English</button>
+    <button class="button" onclick="startGame('Maths')">Maths</button>
+    <button class="button" onclick="startGame('Science')">Science</button>
+    <button class="button" onclick="startGame('Geography')">Geography</button>
+    <button class="button" onclick="showTeacherView()">Teacher</button>
+    <button class="button" onclick="startGame('ColorGame')">Color Game</button>
+    <button class="button" onclick="startGame('ShapesGame')">Shapes Game</button>
+
+    <div id="gameArea">
+        <h2 id="subjectTitle"></h2>
+        <div id="puzzleGrid" class="grid"></div>
+        <div id="questionBox" class="question-box"></div>
+        <button class="button" onclick="nextScreen()">Next</button>
+        <button class="button" onclick="toggleContrast()">Toggle High Contrast</button>
+        <button class="button" onclick="readQuestion()">Read Aloud</button>
+    </div>
+
+    <div id="nextScreen">
+        <h2>Congratulations!</h2>
+        <p>You did it! Want to play more?</p>
+        <button class="button" onclick="showRewardPage()">See Your Rewards</button>
+        <button class="button" onclick="restartGame()">Play Again</button>
+        <button class="button" onclick="endGame()">Exit</button>
+    </div>
+
+    <div id="teacherView" style="display: none;">
+        <h2>Teacher View</h2>
+        <p>Children's Answers:</p>
+        <ul id="responsesList"></ul>
+        <button class="button" onclick="hideTeacherView()">Back</button>
+    </div>
+
+    <div id="rewardPage" style="display: none;">
+        <h2>Rewards & Performance</h2>
+        <p id="performanceText"></p>
+        <button class="button" onclick="hideRewardPage()">Back</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
